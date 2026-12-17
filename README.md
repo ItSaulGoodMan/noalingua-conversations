@@ -2,7 +2,7 @@
 
 Maya moves to a new city and learns to live there: neighbors, trains, doctors, work, friends, and then the beaches, mountains and markets. Short conversations, in thirty places, with the phrases you really need.
 
-300 short conversations (2709 lines) in 30 places, from A1 to B1, for learners of 31 languages. Made for [NoaLingua](https://chromewebstore.google.com/detail/ocimolffhgpeeoifjpjhgikgfbnmlkdh), the language-learning extension: open it, go to the Shelf, and choose *300 conversations*. Anyone may use the files under the licence below.
+300 short conversations (2709 lines) in 30 places, from A1 to B1, for learners of 32 languages. Made for [NoaLingua](https://chromewebstore.google.com/detail/ocimolffhgpeeoifjpjhgikgfbnmlkdh), the language-learning extension: open it, go to the Shelf, and choose *300 conversations*. Anyone may use the files under the licence below.
 
 ## The cast
 
@@ -75,6 +75,7 @@ Written in English. Every other language is **machine-translated** by Mozilla's 
 | Croatian (hr) | [sets/hr.json](sets/hr.json) | ready |
 | Bosnian (bs) | [sets/bs.json](sets/bs.json) | ready |
 | Slovak (sk) | [sets/sk.json](sets/sk.json) | ready |
+| Slovenian (sl) | [sets/sl.json](sets/sl.json) | ready |
 | Czech (cs) | [sets/cs.json](sets/cs.json) | ready |
 | Greek (el) | [sets/el.json](sets/el.json) | ready |
 | Hindi (hi) | [sets/hi.json](sets/hi.json) | ready |
